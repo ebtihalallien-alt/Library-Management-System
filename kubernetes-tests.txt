@@ -1,0 +1,20 @@
+
+STEP 8 - MULTIPLE PODS
+
+kubectl get pods
+
+
+STEP 9 - SCALING TEST
+
+kubectl scale deployment library-app --replicas=3
+
+kubectl get pods
+
+
+STEP 10 - SELF-HEALING TEST
+
+kubectl get pods
+
+kubectl delete pod POD_NAME
+
+kubectl get pods
